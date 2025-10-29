@@ -1,8 +1,6 @@
 ---
 name: using-git-worktree
 description: Create isolated git worktrees at bare repo root level
-when_to_use: when starting feature work that needs isolation from current workspace, before executing implementation plans
-version: 2.0.0
 ---
 
 # Using Git Worktrees (Bare Repo Setup)
